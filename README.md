@@ -271,31 +271,6 @@ esp32-remote-pro/
 
 ---
 
-## 🛠️ Roadmap / Ideas
-
-- [ ] Save IR codes to SPIFFS/NVS (persist across reboots)
-- [ ] Save WiFi scan results to file
-- [ ] Add more games (Breakout, Space Invaders)
-- [ ] Add MPU6050-based gesture controls
-- [ ] Add battery voltage monitoring
-- [ ] Add sound via buzzer
-- [ ] Refactor into multiple .ino/.h files
-- [ ] Add OTA update support
-
----
-
-## 🤝 Contributing
-
-1. Fork the repo
-2. Create a feature branch: `git checkout -b feature/my-feature`
-3. Commit changes: `git commit -m "Add my feature"`
-4. Push: `git push origin feature/my-feature`
-5. Open a Pull Request
-
-Please keep PRs focused and test on real hardware before submitting.
-
----
-
 ## 📜 License
 
 MIT License — see [LICENSE](LICENSE) for details.
@@ -319,8 +294,7 @@ MIT License — see [LICENSE](LICENSE) for details.
 If this project helped you, please ⭐ star the repo and share it with others!
 
 For questions, open an issue or reach out on:
-- 🐦 Twitter/X: [@yourhandle](https://twitter.com/yourhandle)
-- 💬 Discord: [your invite link]
+- insta @arjun_tanwar3337
 
 ---
 
